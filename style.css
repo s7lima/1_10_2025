@@ -1,0 +1,19 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf1fb;
+    padding: 20px;
+  }
+  h1 {
+    color: #3a6ea5;
+  }
+  input, button {
+    margin: 8px 4px 8px 0;
+    padding: 6px;
+  }
+  ul {
+    margin-top: 16px;
+    padding-left: 24px;
+  }
+  li {
+    color: #333;
+  }

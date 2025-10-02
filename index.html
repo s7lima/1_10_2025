@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"> 
+    <script src="app.js" defer></script>
+    <title>Ex.01 - Lista com LocalStorage</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Exemplo LocalStorage</h1>
+        <input type="text" id="item" placeholder="Digite um item">
+        
+        <div class="actions">
+            <button onclick="salvarItem()">Salvar Item</button>
+            <button onclick="mostrarItens()">Mostrar Lista</button>
+            <button onclick="removerUltimo()">Remover Último</button>
+            <button onclick="removerPrimeiro()">Remover Primeiro</button>
+            <button onclick="limparDados()">Limpar Tudo</button>
+        </div>
+
+        <ul id="lista"></ul>
+    </div>
+
+</body>
+</html>
